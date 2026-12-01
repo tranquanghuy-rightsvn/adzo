@@ -1799,7 +1799,8 @@
    "san-pham-cong-nghiep"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-01T17:10:16Z",
+  "smart": true
  },
  {
   "id": "8207",
@@ -1813,7 +1814,8 @@
    "san-pham-cong-nghiep"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-01T17:10:16Z",
+  "smart": true
  },
  {
   "id": "7473",
@@ -1828,7 +1830,8 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-01T17:10:16Z",
+  "smart": true
  },
  {
   "id": "7472",
@@ -1843,7 +1846,8 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-01T17:10:16Z",
+  "smart": true
  },
  {
   "id": "7469",
@@ -1858,7 +1862,8 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-01T17:10:16Z",
+  "smart": true
  },
  {
   "id": "7465",
@@ -1873,7 +1878,8 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-01T17:10:16Z",
+  "smart": true
  },
  {
   "id": "7318",
@@ -1888,7 +1894,8 @@
    "may-thoi-khi/airmac"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-01T17:10:16Z",
+  "smart": true
  },
  {
   "id": "7317",
@@ -1903,7 +1910,8 @@
    "may-thoi-khi/airmac"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-01T17:10:16Z",
+  "smart": true
  },
  {
   "id": "7316",
@@ -1918,7 +1926,8 @@
    "may-thoi-khi/airmac"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-01T17:10:16Z",
+  "smart": true
  },
  {
   "id": "7315",
