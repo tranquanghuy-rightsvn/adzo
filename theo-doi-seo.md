@@ -33,7 +33,7 @@ Cố ý để nguyên (có thể là mẫu khác nhau nhưng chép chung nội d
 - [ ] Tài khoản Google Merchant Center + gửi feed (chủ site làm).
 - [ ] Hồ sơ Google Maps (GBP) (chủ site làm).
 - [ ] Liên kết từ site khác: hiện 0.
-- [ ] Ảnh + thông tin công trình thật cho bài 18/12.
+- [ ] (Không bắt buộc) Ảnh thật hàng trong kho / giao hàng, các câu khách hay gọi hỏi: dùng làm nội dung riêng cho bài viết.
 
 ## Lịch đo
 
