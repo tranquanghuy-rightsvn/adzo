@@ -30,7 +30,8 @@ Cố ý để nguyên (có thể là mẫu khác nhau nhưng chép chung nội d
 ## Việc còn treo
 
 - [x] Giá Bồn Tân Á 5000 lít đứng Gold: 1.384.000đ → 10.550.000đ (07/12, theo giá đại lý trên mạng 9,85–10,85 triệu).
-- [ ] Giá các bồn Tân Á Gold khác có vẻ bị tráo: 500L đứng 3.985.000đ, 3000L đứng 1.050.000đ, 10000L đứng 1.930.000đ (chờ chủ site quyết định).
+- [x] Sửa giá bồn Tân Á Gold theo giá đại lý trên mạng (07/12): 500L đứng 3.985.000 → 1.550.000; 500L ngang 2.648.000 → 1.650.000; 2000L đứng 6.540.000 → 4.100.000; 3000L đứng 1.050.000 → 5.660.000; 10000L đứng 1.930.000 → 20.700.000. Giữ 1000L ngang 2.480.000.
+- [ ] Bồn Nhựa Deko 10000L đứng = 1.528.000đ, vô lý nhưng không tìm được giá trên mạng (chờ chủ site đưa giá). Bồn Deko 5000L và Đại Thành 4000L Gold đứng mỗi loại có 2 bản ghi trùng tên.
 - [ ] Tài khoản Google Merchant Center + gửi feed (chủ site làm).
 - [ ] Hồ sơ Google Maps (GBP) (chủ site làm).
 - [ ] Liên kết từ site khác: hiện 0.
