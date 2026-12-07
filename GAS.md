@@ -328,6 +328,7 @@ số, thẻ, quy trình, slider ảnh, tab, hỏi đáp xổ xuống...). Có �
      "<Tên> giá <giá>: hàng chính hãng tại Adzo, <tình trạng>, giao hàng tận nơi. Gọi <hotline> để được tư vấn và báo giá."
      Muốn mô tả riêng: nhập Mô tả SEO gọn, ≤ 160 ký tự, không "..." ở cuối.
    - Feed Google Merchant Center `https://www.adzo.vn/google-merchant-feed.xml` (sản phẩm có giá + ảnh; hãng = tên danh mục con).
+   - Trang phân trang `-trang-N`: mô tả tự thêm "(trang N)". Sản phẩm không giá ("Liên hệ"): chỉ khai báo ItemPage, không Product (Google báo lỗi Product thiếu offers). Ảnh chính trang sản phẩm có `fetchpriority="high"`.
    - Gộp sản phẩm trùng: xoá bản trùng + dòng 301 trong `html/_redirects` (24 dòng ngày 07/12/2026, luật tĩnh).
 
 ## III-B. Danh mục sản phẩm

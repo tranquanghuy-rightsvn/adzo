@@ -693,7 +693,7 @@ window.TAHAWA_DATA = {
     },
     {
      "id": "2986",
-     "name": "Chậu rửa chén 2 hộc 9048",
+     "name": "Chậu rửa chén 2 hộc 9048D inox 304 dày 2 ly",
      "href": "/chau-rua-chen-2-hoc-9048/",
      "img": "/assets/img/images/2986.jpg",
      "price": "7.020.000VND",
@@ -705,7 +705,7 @@ window.TAHAWA_DATA = {
     },
     {
      "id": "2996",
-     "name": "Chậu rửa chén 2 hộc 9048",
+     "name": "Chậu rửa chén 2 hộc điều 9048 inox 304 dày 0,8 ly",
      "href": "/chau-rua-chen-2-hoc-9048-2/",
      "img": "/assets/img/images/2996.jpg",
      "price": "1.950.000VND",

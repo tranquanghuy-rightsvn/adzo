@@ -149,7 +149,9 @@ function pageLd(html, urlPath, bodyClass, meta) {
         seller: { '@id': SITE_URL + '/#organization' },
       };
     }
-    graph.push({ '@type': 'ItemPage', ...base, mainEntity: { '@id': url + '#product' } }, product);
+    // Sản phẩm "Liên hệ" (không giá): Google báo lỗi Product thiếu offers -> chỉ khai báo ItemPage.
+    if (price) graph.push({ '@type': 'ItemPage', ...base, mainEntity: { '@id': url + '#product' } }, product);
+    else graph.push({ '@type': 'ItemPage', ...base });
   } else if (bodyClass.includes('post_detail')) {
     const d = pick(html, /post-detail-date">[\s\S]*?(\d{2}\/\d{2}\/\d{4})/);
     const iso = d ? `${d.slice(6)}-${d.slice(3, 5)}-${d.slice(0, 2)}` : undefined;
@@ -214,6 +216,11 @@ function processPage(html, urlPath) {
       description = `${name} chính hãng, giá tốt tại Adzo${pg ? ' (trang ' + pg[1] + ')' : ''}. Giao hàng tận nơi, hotline ${S.hotline}.`;
     }
     else if (urlPath !== '/') description = `${title.replace(/\s*-\s*Adzo$/, '')} - Adzo.vn: ${ORG.slogan}. Hotline ${S.hotline}.`;
+  }
+  // Trang phân trang (-trang-N) dùng chung mô tả với trang 1 -> thêm "(trang N)" để không trùng.
+  const pgUrl = urlPath.match(/-trang-(\d+)\/?$/);
+  if (pgUrl && description && !description.includes('trang ' + pgUrl[1])) {
+    description = description.replace(/[.\s…]*$/, '') + ` (trang ${pgUrl[1]}).`;
   }
   const descTag = `<meta name="description" content="${esc(description)}">`;
   html = /<meta name="description"/.test(html)

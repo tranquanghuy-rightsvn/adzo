@@ -225,7 +225,7 @@ const withSidebar = (ctx, mainHtml, mainCls = '', extra = {}) => `<div class="pa
    ========================================================= */
 function productPage(ctx, p, d) {
   const gallery = d.gallery.length ? d.gallery : [{ img: S.logo, full: S.logo }];
-  const main = gallery.map((g, i) => `<a class="img-main-href" href="${esc(g.full || g.img)}" data-index="${i}"${i ? ' hidden' : ''}><img class="img-main-detail" src="${esc(g.img)}" alt="${esc(d.name)}"${i ? ' loading="lazy"' : ''}><i class="fa fa-expand"></i></a>`).join('');
+  const main = gallery.map((g, i) => `<a class="img-main-href" href="${esc(g.full || g.img)}" data-index="${i}"${i ? ' hidden' : ''}><img class="img-main-detail" src="${esc(g.img)}" alt="${esc(d.name)}"${i ? ' loading="lazy"' : ' fetchpriority="high"'}><i class="fa fa-expand"></i></a>`).join('');
   const thumbs = d.thumbs.length > 1
     ? `<div class="pd-thumbs-wrap"><div class="carousel carousel--d pd-thumbs" data-items="4,4,4,4" data-margin="15" data-nav="true">${d.thumbs.map((t, i) => `<div class="pd-thumb${i ? '' : ' is-current'}" data-index="${i}"><a style="background-image:url(${esc(t)})"><img src="${esc(t)}" alt="" loading="lazy" draggable="false"></a></div>`).join('')}</div></div>`
     : '';

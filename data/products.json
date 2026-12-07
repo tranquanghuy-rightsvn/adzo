@@ -160,10 +160,11 @@
   "img": "/assets/img/images/7452.jpg",
   "categories": [
    "may-bom-nuoc",
-   "san-pham-cong-nghiep"
+   "san-pham-cong-nghiep",
+   "may-bom-nuoc/may-bom-bentas"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-11-04T15:50:04Z",
+  "updated_at": "2026-12-07T13:30:00Z",
   "smart": true
  },
  {
@@ -4442,7 +4443,7 @@
  {
   "id": "2986",
   "slug": "chau-rua-chen-2-hoc-9048",
-  "name": "Chậu rửa chén 2 hộc 9048",
+  "name": "Chậu rửa chén 2 hộc 9048D inox 304 dày 2 ly",
   "price": 7020000,
   "old_price": null,
   "img": "/assets/img/images/2986.jpg",
@@ -4452,7 +4453,7 @@
    "chau-rua-chen-bat"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1058",
@@ -4472,7 +4473,7 @@
  {
   "id": "2996",
   "slug": "chau-rua-chen-2-hoc-9048-2",
-  "name": "Chậu rửa chén 2 hộc 9048",
+  "name": "Chậu rửa chén 2 hộc điều 9048 inox 304 dày 0,8 ly",
   "price": 1950000,
   "old_price": null,
   "img": "/assets/img/images/2996.jpg",
@@ -4482,7 +4483,7 @@
    "chau-rua-chen-bat"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1049",
@@ -6353,7 +6354,7 @@
    "may-bom-nuoc/may-bom-app"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "371",
@@ -6548,7 +6549,7 @@
    "bon-nuoc/dai-thanh"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1329",
@@ -6983,7 +6984,7 @@
    "bon-nuoc/dai-thanh"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1390",
@@ -8005,7 +8006,7 @@
    "may-bom-nuoc/may-bom-dragonsea"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "2286",
@@ -8035,7 +8036,7 @@
    "may-bom-nuoc/may-bom-dragonsea"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "2291",
@@ -8065,7 +8066,7 @@
    "may-bom-nuoc/may-bom-dragonsea"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "7007",
@@ -8981,21 +8982,6 @@
   "updated_at": "2026-10-18T06:05:40Z"
  },
  {
-  "id": "478",
-  "slug": "bon-nhua-son-ha-500l-ngang-2",
-  "name": "Bồn Nhựa Sơn Hà 500L ngang",
-  "price": 1478000,
-  "old_price": null,
-  "img": "/assets/img/images/478.jpg",
-  "categories": [
-   "san-pham-cong-nghiep",
-   "bon-nuoc",
-   "bon-nuoc/son-ha"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
- },
- {
   "id": "475",
   "slug": "bon-nhua-son-ha-1000l-ngang-2",
   "name": "Bồn Nhựa Sơn Hà 1000L ngang",
@@ -9068,7 +9054,7 @@
    "bon-nuoc/dai-thanh"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "2934",
@@ -9663,7 +9649,7 @@
    "bon-nuoc/dai-phu"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "665",
@@ -10246,7 +10232,7 @@
    "bon-nuoc/dai-thanh"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "976",
@@ -10559,7 +10545,7 @@
    "bon-nuoc/dai-phu"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "2345",
@@ -10633,7 +10619,7 @@
    "bon-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "3781",
@@ -10663,7 +10649,7 @@
    "bon-nuoc/dai-phu"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "3776",
@@ -10708,7 +10694,7 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "3006",
@@ -10723,7 +10709,7 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "3008",
@@ -10873,7 +10859,7 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "3002",
@@ -10933,7 +10919,7 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "2998",
@@ -10948,7 +10934,7 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "3258",
@@ -11038,7 +11024,7 @@
    "bon-nuoc/deko"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1274",
@@ -11068,7 +11054,7 @@
    "bon-nuoc/deko"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1223",
@@ -11128,7 +11114,7 @@
    "bon-nuoc/deko"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1217",
@@ -11218,7 +11204,7 @@
    "bon-nuoc/deko"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1246",
@@ -11293,7 +11279,7 @@
    "bon-nuoc/deko"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1231",
@@ -11323,7 +11309,7 @@
    "bon-nuoc/deko"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1227",
@@ -11413,7 +11399,7 @@
    "bon-nuoc/deko"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1310",
@@ -11518,7 +11504,7 @@
    "bon-nuoc/deko"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1302",
@@ -11548,7 +11534,7 @@
    "bon-nuoc/son-ha"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1301",
@@ -11584,7 +11570,7 @@
   "id": "1026",
   "slug": "bon-nhua-deko-10000l-dung",
   "name": "Bồn Nhựa Deko 10000L đứng",
-  "price": 1528000,
+  "price": 18300000,
   "old_price": null,
   "img": "/assets/img/images/1026.jpg",
   "categories": [
@@ -11593,7 +11579,7 @@
    "bon-nuoc/deko"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "1305",
@@ -13618,7 +13604,7 @@
    "bon-nuoc/hwata"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:00:00Z"
  },
  {
   "id": "3050",
@@ -18426,21 +18412,6 @@
   "updated_at": "2026-10-18T06:05:40Z"
  },
  {
-  "id": "4269",
-  "slug": "may-bom-pentax-cm314-3hp-220v-2",
-  "name": "Máy Bơm Pentax CM314 3Hp 220v",
-  "price": 12600000,
-  "old_price": null,
-  "img": "/assets/img/images/4269.jpg",
-  "categories": [
-   "may-bom-nuoc",
-   "san-pham-cong-nghiep",
-   "may-bom-nuoc/may-bom-pentax"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
- },
- {
   "id": "875",
   "slug": "motor-vtc-2hp-220v-tua-1450",
   "name": "Motor VTC 2HP 220V tua 1450",
@@ -18603,7 +18574,7 @@
    "may-bom-nuoc/may-bom-pentax"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T13:30:00Z"
  },
  {
   "id": "2578",
@@ -19532,292 +19503,6 @@
   "updated_at": "2026-10-18T06:05:40Z"
  },
  {
-  "id": "8389",
-  "slug": "bon-inox-316-dai-thanh-1000l-ngang",
-  "name": "Bồn Inox Đại Thành Vigo 1000 lít ngang",
-  "price": 4600000,
-  "old_price": null,
-  "img": "/assets/img/images/8389.jpg",
-  "categories": [
-   "bon-nuoc/dai-thanh"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8390",
-  "slug": "bon-inox-dai-thanh-1000l-ngang",
-  "name": "Bồn inox Đại Thành 1000 lít ngang",
-  "price": 3849000,
-  "old_price": null,
-  "img": "/assets/img/images/8390.jpg",
-  "categories": [
-   "bon-nuoc/dai-thanh"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8392",
-  "slug": "bon-nhua-10m3-dung-dai-thanh",
-  "name": "Bồn nhựa 10m3 đứng Đại Thành THM",
-  "price": 18290000,
-  "old_price": null,
-  "img": "/assets/img/images/8392.jpg",
-  "categories": [
-   "bon-nuoc/dai-thanh"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8395",
-  "slug": "bon-nhua-dai-phu-1000l-ngang",
-  "name": "Bồn Nhựa Đại Phú 5000L ngang",
-  "price": 16000000,
-  "old_price": null,
-  "img": "/assets/img/images/8395.jpg",
-  "categories": [
-   "bon-nuoc/dai-phu"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8397",
-  "slug": "bon-nhua-dai-phu-500l-ngang",
-  "name": "Bồn Nhựa Đại Phú 3000L ngang",
-  "price": 7800000,
-  "old_price": null,
-  "img": "/assets/img/images/8397.jpg",
-  "categories": [
-   "bon-nuoc/dai-phu"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8399",
-  "slug": "bon-nhua-dai-thanh-4000-lit-dung-thm",
-  "name": "Bồn Nhựa Đại Thành 4000 lít đứng Gold",
-  "price": 6521000,
-  "old_price": null,
-  "img": "/assets/img/images/8399.jpg",
-  "categories": [
-   "bon-nuoc/dai-thanh"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8401",
-  "slug": "bon-nhua-dai-thanh-750l-dung-thm",
-  "name": "Bồn Nhựa Đại Phú 5000 lít đứng",
-  "price": 9050000,
-  "old_price": null,
-  "img": "/assets/img/images/8401.jpg",
-  "categories": [
-   "bon-nuoc/dai-phu"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8402",
-  "slug": "bon-nhua-nam-thanh-300-lit-dung",
-  "name": "Bồn Nhựa Nam Thành 300L đứng",
-  "price": 1200000,
-  "old_price": null,
-  "img": "/assets/img/images/8402.jpg",
-  "categories": [
-   "bon-nuoc"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8403",
-  "slug": "bon-nhua-son-ha-1000l-dung",
-  "name": "Bồn Nhựa DEKO 1000L đứng",
-  "price": 1885000,
-  "old_price": null,
-  "img": "/assets/img/images/8403.jpg",
-  "categories": [
-   "bon-nuoc/deko"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8404",
-  "slug": "bon-nhua-son-ha-1000l-ngang",
-  "name": "Bồn Nhựa DEKO 1000L ngang",
-  "price": 2432640,
-  "old_price": null,
-  "img": "/assets/img/images/8404.jpg",
-  "categories": [
-   "bon-nuoc/deko"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8405",
-  "slug": "bon-nhua-son-ha-1500l-dung",
-  "name": "Bồn Nhựa Deko 1500L đứng",
-  "price": 2805000,
-  "old_price": null,
-  "img": "/assets/img/images/8405.jpg",
-  "categories": [
-   "bon-nuoc/deko"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8406",
-  "slug": "bon-nhua-son-ha-2000l-dung",
-  "name": "Bồn Nhựa Deko 2000L đứng",
-  "price": 3498000,
-  "old_price": null,
-  "img": "/assets/img/images/8406.jpg",
-  "categories": [
-   "bon-nuoc/deko"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8407",
-  "slug": "bon-nhua-son-ha-3000l-dung",
-  "name": "Bồn Nhựa Deko 3000L đứng",
-  "price": 5305000,
-  "old_price": null,
-  "img": "/assets/img/images/8407.jpg",
-  "categories": [
-   "bon-nuoc/deko"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8408",
-  "slug": "bon-nhua-son-ha-300l-dung",
-  "name": "Bồn Nhựa DEKO 300 lít đứng",
-  "price": 948000,
-  "old_price": null,
-  "img": "/assets/img/images/8408.jpg",
-  "categories": [
-   "bon-nuoc/deko"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8409",
-  "slug": "bon-nhua-son-ha-4000l-dung",
-  "name": "Bồn Nhựa Deko 5000L đứng",
-  "price": 6133500,
-  "old_price": null,
-  "img": "/assets/img/images/8409.jpg",
-  "categories": [
-   "bon-nuoc/deko"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8410",
-  "slug": "bon-nhua-son-ha-500l-dung",
-  "name": "Bồn Nhựa DEKO 500 lít đứng",
-  "price": 1278000,
-  "old_price": null,
-  "img": "/assets/img/images/8410.jpg",
-  "categories": [
-   "bon-nuoc/deko"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8411",
-  "slug": "bon-nhua-son-ha-700l-dung",
-  "name": "Bồn Nhựa Deko 10000L đứng",
-  "price": 18300000,
-  "old_price": null,
-  "img": "/assets/img/images/8411.jpg",
-  "categories": [
-   "bon-nuoc/deko"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8413",
-  "slug": "may-bom-app-mts-163t-3hp-380v",
-  "name": "Máy bơm APP MTS-163T (3HP 380v)",
-  "price": 9450000,
-  "old_price": null,
-  "img": "/assets/img/images/8413.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-app"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8416",
-  "slug": "may-bom-bentas-aqn-5b",
-  "name": "Máy Bơm Bentas MHF-5B (1HP họng 60)",
-  "price": 1750000,
-  "old_price": null,
-  "img": "/assets/img/images/8416.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-bentas"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8417",
-  "slug": "may-bom-dragonsea-1-5hp-hong-114",
-  "name": "Máy bơm Dragonsea 1100w họng 114 (SHFm6CR)",
-  "price": 3575000,
-  "old_price": null,
-  "img": "/assets/img/images/8417.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-dragonsea"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8418",
-  "slug": "may-bom-dragonsea-1-5hp-hong-60-shfm5bm",
-  "name": "Máy bơm Dragonsea 1100w họng 60 (SHFm5BM)",
-  "price": 2920000,
-  "old_price": null,
-  "img": "/assets/img/images/8418.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-dragonsea"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8419",
-  "slug": "may-bom-dragonsea-1-5hp-hong-90-shfm6c",
-  "name": "Máy Bơm Nước Dragonsea SHFm6C (1.5HP họng 90)",
-  "price": 3425000,
-  "old_price": null,
-  "img": "/assets/img/images/8419.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-dragonsea"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
   "id": "8426",
   "slug": "may-bom-lepono-5hp-hong-114-ac400b4",
   "name": "Máy bơm Lepono AC400BF4 (5.5HP họng 114)",
@@ -19828,71 +19513,6 @@
    "may-bom-nuoc/may-bom-lepono",
    "may-bom-nuoc",
    "san-pham-cong-nghiep"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8427",
-  "slug": "may-bom-maro-1-5hp-hong-60",
-  "name": "Máy bơm Maro XGm-5BM (1.5Hp họng 60)",
-  "price": 2550000,
-  "old_price": null,
-  "img": "/assets/img/images/8427.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-maro"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8428",
-  "slug": "may-bom-maro-1-5hp-hong-90",
-  "name": "Máy bơm Maro XGm-6C (1.5Hp Họng 90)",
-  "price": 2990000,
-  "old_price": null,
-  "img": "/assets/img/images/8428.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-maro"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8429",
-  "slug": "may-bom-maro-2hp-hong-60",
-  "name": "Máy bơm Maro XGm-5AM (2Hp họng 60)",
-  "price": 2770000,
-  "old_price": null,
-  "img": "/assets/img/images/8429.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-maro"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8430",
-  "slug": "may-bom-maro-4hp-xgm-7br",
-  "name": "Máy bơm Maro 4Hp họng 114 (XGm/7BR)",
-  "price": 4500000,
-  "old_price": null,
-  "img": "/assets/img/images/8430.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-maro"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-12-07T09:00:00Z"
- },
- {
-  "id": "8431",
-  "slug": "may-bom-maro-5-5hp-xgm-7ar",
-  "name": "Máy bơm Maro XGm7AR (5.5H họng 114)",
-  "price": 4800000,
-  "old_price": null,
-  "img": "/assets/img/images/8431.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
   "updated_at": "2026-12-07T09:00:00Z"
