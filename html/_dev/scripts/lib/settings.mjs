@@ -7,16 +7,16 @@ import path from 'node:path';
 export const DEFAULTS = {
   brand_name: 'Adzo',
   legal_name: 'Công Ty TNHH Adzo',
-  home_title: 'Adzo - Thiết Bị Công Nghiệp Nhật Bản Chính Hãng',
+  home_title: 'Adzo - Bồn nước, máy bơm, thiết bị công nghiệp chính hãng',
   home_description: 'Adzo.vn - Cửa hàng thiết bị công nghiệp & gia dụng chính hãng: máy bơm nước, bồn nước inox, bồn nhựa, ' +
     'máy nước nóng năng lượng mặt trời, motor điện, máy thổi khí. Giao hàng tận nơi, hotline 0903 88 91 02.',
   home_keywords: '',
   logo: '/assets/img/media/logo-adzo.png',
   favicon: '/assets/img/media/favicon.png',
   og_image: '/assets/img/media/logo-adzo.png',
-  topbar_text: 'Adzo.vn - Cửa hàng thiết bị công nghiệp & gia dụng chính hãng Nhật Bản',
+  topbar_text: 'Adzo.vn - Bán hàng online thiết bị công nghiệp & gia dụng chính hãng',
   slogan: 'Đồng hành cùng hiệu suất',
-  tagline: 'Thiết bị công nghiệp & gia dụng chính hãng Nhật Bản',
+  tagline: 'Thiết bị công nghiệp & gia dụng chính hãng',
   hotline: '0903 88 91 02',
   zalo: '', // trống = dùng số hotline
   address: '39/14A Đường Phú Thọ, Phường 1, Quận 11, TP Hồ Chí Minh, Việt Nam',

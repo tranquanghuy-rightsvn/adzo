@@ -1653,5 +1653,5 @@ window.TAHAWA_DATA = {
    "text": "Mình có mua máy lọc không khí của Adzo - máy sử dụng rất ổn định, lọc cũng rất tốt, lâu lâu thay màng lọc 1 lần mới thấy không khí nhà mình nó dơ như thế nào."
   }
  ],
- "alt": "Adzo - Thiết Bị Công Nghiệp Nhật Bản Chính Hãng"
+ "alt": "Adzo - Bồn nước, máy bơm, thiết bị công nghiệp chính hãng"
 };
