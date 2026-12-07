@@ -32,6 +32,17 @@ const url = (p) => '/' + p + '/';
 const pagedUrl = (p, n) => (n === 1 ? url(p) : '/' + p + '-trang-' + n + '/');
 const dmy = (iso) => { const m = String(iso || '').match(/^(\d{4})-(\d{2})-(\d{2})/); return m ? `${m[3]}/${m[2]}/${m[1]}` : String(iso || ''); };
 const lines = (s) => String(s || '').split(/\n+/).map((l) => l.trim()).filter(Boolean);
+const day = (iso) => (String(iso || '').match(/^\d{4}-\d{2}-\d{2}/) || [''])[0];
+
+// Tên danh mục cũ viết HOA ("BỒN NƯỚC Hwata") -> "Bồn nước Hwata" cho <title>. Chỉ hạ chữ các từ viết hoa
+// toàn bộ có dấu tiếng Việt (hoặc vài từ chung), giữ nguyên tên viết tắt như VTC, APP, RO (SEO 12/2026).
+const CAPS_WORDS = new Set(['MOTOR', 'MAY']);
+export function niceCase(s) {
+  const t = String(s || '').replace(/\S+/g, (w) => (w.length > 1 && w === w.toUpperCase() && w !== w.toLowerCase() &&
+    (/[^\x00-\x7F]/.test(w) || CAPS_WORDS.has(w)) ? w.toLowerCase() : w));
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
+const priceShort = (n) => String(Math.round(Number(n))).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ';
 
 export function formatPrice(n) {
   if (n == null || n === '' || !Number(n)) return '';
@@ -196,8 +207,31 @@ function suggestFor(p, d, bySlug, all) {
   return picked.map(productCard);
 }
 
-export function buildCmsPages(cms) {
+export function buildCmsPages(cms, opts = {}) {
   const pages = {};
+  const hotline = opts.hotline || '0903 88 91 02';
+  // Mô tả SEO nhập từ site cũ: nhiều sản phẩm dùng chung 1 mô tả hoặc lặp tên sản phẩm ("Bồn A Bồn A thùng...").
+  // Những mô tả đó bị bỏ, thay bằng mô tả sinh từ tên + giá (SEO 12/2026). Mô tả riêng, gọn vẫn giữ.
+  const metaCount = new Map();
+  for (const d of cms.productDetails.values()) {
+    const m = String(d.meta_description || '').trim();
+    if (m) metaCount.set(m, (metaCount.get(m) || 0) + 1);
+  }
+  const badMeta = (d) => {
+    const m = String(d.meta_description || '').trim();
+    if (!m) return true;
+    const head = String(d.name || '').toLowerCase().slice(0, 20);
+    const own = hotline.replace(/\D/g, '');
+    const otherPhone = (m.match(/0\d{2,3}[\s.]?\d{3}[\s.]?\d{3,4}/g) || []).some((x) => x.replace(/\D/g, '') !== own);
+    // Mô tả trích tự động từ site cũ (cắt giữa câu, kết thúc "...") hoặc chứa số điện thoại nơi khác -> bỏ.
+    return metaCount.get(m) > 1 || m.length > 165 || /(\.\.\.|…)$/.test(m) || otherPhone ||
+      (head && m.toLowerCase().split(head).length > 2);
+  };
+  const productMeta = (d, priceText) => {
+    const status = String(d.status || 'Còn hàng').toLowerCase();
+    return `${d.name}${priceText ? ' giá ' + priceText : ''}: hàng chính hãng tại Adzo, ${status}, giao hàng tận nơi. ` +
+      `Gọi ${hotline} để được tư vấn và báo giá.`;
+  };
   const PT = tree(cms.productCats);
   const BT = tree(cms.postCats);
 
@@ -226,10 +260,11 @@ export function buildCmsPages(cms) {
     const at = peers.indexOf(p);
     const related = [];
     for (let i = 1; i < peers.length && related.length < 4; i++) related.push(productCard(peers[(at + i) % peers.length]));
-    const desc = d.meta_description || (text(d.content_html || d.short_desc).slice(0, 160) + '...');
+    const desc = badMeta(d) ? productMeta(d, Number(d.price) ? priceShort(d.price) : '') : d.meta_description;
     const smart = smartContent(d);
     pages[url(p.slug)] = {
       type: 'product',
+      lastmod: day(d.updated_at || d.created_at),
       smartCss: smart ? smart.css : null,
       name: d.name,
       id: String(d.id),
@@ -257,9 +292,25 @@ export function buildCmsPages(cms) {
     };
   }
 
+  const kids = (c) => cms.productCats.filter((k) => k.parent === c.path && inCat.get(k.path).length);
   for (const c of cms.productCats) {
     const list = inCat.get(c.path);
     const total = Math.max(1, Math.ceil(list.length / PRODUCTS_PER_PAGE));
+    // Tiêu đề + đoạn giới thiệu sinh từ dữ liệu thật của danh mục (số mẫu, khoảng giá, các hãng) - SEO 12/2026.
+    const base = niceCase(c.meta_title || c.name);
+    const prices = list.map((p) => Number((cms.productDetails.get(p.slug) || {}).price)).filter((n) => n > 0);
+    const min = prices.length ? Math.min(...prices) : 0;
+    const max = prices.length ? Math.max(...prices) : 0;
+    const title1 = list.length && !/\d/.test(base)
+      ? `${base}: ${list.length} mẫu${min ? ', giá từ ' + priceShort(min) : ''}` : base;
+    const parent = c.parent ? PT.by.get(c.parent) : null;
+    const sub = kids(c);
+    const intro = list.length ? '<p><strong>' + esc(niceCase(c.h1 || c.name)) + '</strong> tại Adzo hiện có ' + list.length + ' sản phẩm' +
+      (min ? (min === max ? ', giá ' + priceShort(min) : ', giá từ ' + priceShort(min) + ' đến ' + priceShort(max)) : '') +
+      '. Hàng chính hãng, giao hàng tận nơi, gọi ' + esc(hotline) + ' để được tư vấn chọn mẫu phù hợp.</p>' +
+      (sub.length ? '<p>Xem theo hãng / loại: ' + sub.map((k) => `<a href="${url(k.path)}">${esc(niceCase(k.h1 || k.name))}</a>`).join(', ') + '.</p>' : '') +
+      (parent ? `<p>Xem tất cả: <a href="${url(parent.path)}">${esc(niceCase(parent.h1 || parent.name))}</a>.</p>` : '') : '';
+    const lastmod = list.reduce((m, p) => { const t = day((cms.productDetails.get(p.slug) || {}).updated_at); return t > m ? t : m; }, '');
     for (let n = 1; n <= total; n++) {
       const slice = list.slice((n - 1) * PRODUCTS_PER_PAGE, n * PRODUCTS_PER_PAGE);
       pages[pagedUrl(c.path, n)] = {
@@ -271,8 +322,9 @@ export function buildCmsPages(cms) {
           ? `Hiển thị ${(n - 1) * PRODUCTS_PER_PAGE + 1} - ${(n - 1) * PRODUCTS_PER_PAGE + slice.length} / ${list.length} kết quả`
           : 'Hiện chưa có sản phẩm nào.',
         pagination: pagination(c.path, n, total),
-        description: n === 1 ? c.description || '' : '',
-        meta: { title: c.meta_title || c.name, description: c.meta_description || '', keywords: c.meta_keywords || '', ogImage: c.og_image || null },
+        description: n === 1 ? c.description || intro : '',
+        lastmod,
+        meta: { title: n === 1 ? title1 : base + ' - Trang ' + n, description: n === 1 ? c.meta_description || '' : '', keywords: c.meta_keywords || '', ogImage: c.og_image || null },
         breadcrumbs: crumbs(PT, c, false),
       };
     }
@@ -306,6 +358,7 @@ export function buildCmsPages(cms) {
     const smart = smartContent(d);
     pages[url(p.slug)] = {
       type: 'post',
+      lastmod: day(d.updated_at || d.date),
       smartCss: smart ? smart.css : null,
       title: d.title,
       date: dmy(d.date),

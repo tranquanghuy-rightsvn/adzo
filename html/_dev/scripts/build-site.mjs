@@ -21,7 +21,7 @@ T.setSettings(S);
 
 /* ---------- Dữ liệu CMS (data/) gộp vào site.pages ---------- */
 const cmsData = await loadCms(REPO);
-const cms = buildCmsPages(cmsData);
+const cms = buildCmsPages(cmsData, { hotline: S.hotline });
 for (const p of Object.keys(cms.pages)) {
   if (site.pages[p]) console.warn('CẢNH BÁO: trang CMS trùng URL với site.json, bỏ trang CMS:', p);
   else site.pages[p] = cms.pages[p];
@@ -92,16 +92,84 @@ function write(urlPath, html) {
 }
 
 /* ---------- Trang chủ ---------- */
-write('/', T.layout(ctx, {
+// SEO 12/2026: trước đây mọi khối trang chủ do js/home.js điền sau khi tải -> HTML gốc chỉ ~15 chữ, không H1,
+// ảnh banner (LCP) chờ JS mới tải. Nay build điền sẵn: H1, tiêu đề các khối, lưới sản phẩm (khối không phải
+// carousel nên không xô lệch bố cục) và ảnh banner đầu tiên. home.js vẫn chạy và vẽ lại y hệt (cùng mẫu HTML).
+const hEsc = (v) => String(v == null ? '' : v).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const hLink = (h) => (h ? hEsc(h) : '#');
+const STARS = '<i class="fa fa-star"></i>'.repeat(5);
+function homeCard(p) { // = productCard() trong js/home.js
+  let buttons;
+  if (p.btn === 'contact') buttons = '<a href="' + hLink(p.bhref) + '" class="btn-item btn-contact"><i class="fa fa-phone-alt"></i> <span>Liên hệ</span></a>';
+  else if (p.btn === 'link') buttons = '<a href="' + hLink(p.bhref) + '" class="btn-item" rel="nofollow"><i class="fa fa-shopping-cart"></i> <span>MUA NGAY</span></a>';
+  else buttons = '<div class="product-buttons-group"><button type="button" class="btn-item add_to_cart"><i class="fa fa-shopping-cart"></i> <span>Thêm vào giỏ hàng</span></button></div>';
+  return '<div class="product-item" data-name="' + hEsc(p.name) + '" data-price="' + hEsc(p.price) + '" data-old="' + hEsc(p.old || '') + '" data-disc="' + hEsc(p.disc || '') + '" data-img="' + hEsc(p.img) + '" data-href="' + hEsc(p.href) + '">' +
+    '<figure class="photoframe"><div class="img-product"><a href="' + hLink(p.href) + '"><img src="' + hEsc(p.img) + '" alt="' + hEsc(p.name) + '" loading="lazy" draggable="false"></a><div class="img-btns"></div></div>' +
+    '<figcaption class="infor-product"><h3 class="product-title"><a href="' + hLink(p.href) + '" class="two-lines">' + hEsc(p.name) + '</a></h3>' +
+    '<div class="review">' + STARS + '</div><p class="price"><strong class="new">' + hEsc(p.price) + '</strong>' +
+    (p.old ? ' <span class="old">' + hEsc(p.old) + '</span>' : '') + (p.disc ? ' <span class="label-discount">' + hEsc(p.disc) + '</span>' : '') + ' </p>' +
+    '<div class="btn-purchased">' + buttons + '</div></figcaption></figure></div>';
+}
+function prerenderHome(html) {
+  const D = homeData;
+  html = html.replace('<main class="page-content" id="page-content">',
+    '<main class="page-content" id="page-content">\n    <h1 class="visually-hidden">' + hEsc(S.home_title) + '</h1>');
+  html = html.replace(/(<h2 class="heading" data-heading="(\w+)">)(<\/h2>)/g, (m, open, k, close) =>
+    open + hEsc(((D.products || {})[k] || {}).heading || '') + close);
+  html = html.replace(/(<div class="product-grid" data-product-grid="(\w+)" data-cols="([^"]*)">)(<\/div>)/g, (m, open, k, cols, close) =>
+    open + (((D.products || {})[k] || {}).items || []).map((p) => '<div class="' + hEsc(cols) + '">' + homeCard(p) + '</div>').join('') + close);
+  const h = (D.hero || [])[0];
+  if (h) {
+    const lg = h.lg || h.img, sm = h.sm || lg;
+    const pic = '<picture><source media="(min-width: 650px)" srcset="' + hEsc(lg) + '"><source media="(min-width: 350px)" srcset="' + hEsc(sm) + '">' +
+      '<img src="' + hEsc(lg) + '" alt="' + hEsc(h.alt || D.alt || '') + '" draggable="false" fetchpriority="high"></picture>';
+    html = html.replace(/(<div class="carousel carousel--slider carousel--hero" data-hero[^>]*>)(<\/div>)/,
+      (m, open, close) => open + '<div class="hero-item">' + (h.href ? '<a href="' + hLink(h.href) + '">' + pic + '</a>' : pic) + '</div>' + close);
+  }
+  return html;
+}
+write('/', prerenderHome(T.layout(ctx, {
   path: '/', bodyClass: 'homepage', isHome: true,
   meta: { title: S.home_title, description: S.home_description, keywords: S.home_keywords, ogImage: S.og_image },
   main: P.homeMain, scripts: ['/js/data.js', '/js/home.js'],
-}));
+})));
 
 /* ---------- Các trang ---------- */
 for (const [p, d] of Object.entries(site.pages)) {
   const html = T.renderPage(ctx, p, d);
   if (html) write(p, html);
+}
+
+/* ---------- Feed Google Merchant Center (đăng sản phẩm miễn phí lên Google Mua sắm) - SEO 12/2026 ---------- */
+// Chỉ sản phẩm có giá. Hãng = tên danh mục con (vd bon-nuoc/son-ha -> "Sơn Hà"). Không có mã vạch -> identifier_exists=no.
+{
+  const SITE = 'https://www.adzo.vn';
+  const x = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&apos;' }[c]));
+  const plain = (h) => String(h || '').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const catBy = new Map(cmsData.productCats.map((c) => [c.path, c]));
+  const items = [];
+  for (const p of cmsData.products) {
+    const d = cmsData.productDetails.get(p.slug);
+    if (!d || !(Number(d.price) > 0)) continue;
+    const img = (d.images || []).filter(Boolean)[0];
+    if (!img) continue;
+    const brandCat = (p.categories || []).map((c) => catBy.get(c)).filter((c) => c && c.parent)
+      .sort((a, b) => b.path.split('/').length - a.path.split('/').length)[0];
+    const desc = (plain(d.short_desc) || plain(d.content_html) || d.name).slice(0, 4900);
+    const pt = (p.categories || []).map((c) => catBy.get(c)).filter(Boolean).map((c) => c.name).slice(0, 3).join(' > ');
+    items.push('<item>' +
+      `<g:id>${x(d.id)}</g:id><title>${x(String(d.name).slice(0, 150))}</title><description>${x(desc)}</description>` +
+      `<link>${SITE}/${x(p.slug)}/</link><g:image_link>${SITE}${x(encodeURI(img))}</g:image_link>` +
+      (d.images || []).filter(Boolean).slice(1, 6).map((i) => `<g:additional_image_link>${SITE}${x(encodeURI(i))}</g:additional_image_link>`).join('') +
+      `<g:availability>${/hết/i.test(d.status || '') ? 'out_of_stock' : 'in_stock'}</g:availability>` +
+      `<g:price>${Math.round(Number(d.price))} VND</g:price><g:condition>new</g:condition>` +
+      (brandCat ? `<g:brand>${x(brandCat.name)}</g:brand>` : '') + '<g:identifier_exists>no</g:identifier_exists>' +
+      (pt ? `<g:product_type>${x(pt)}</g:product_type>` : '') + '</item>');
+  }
+  await fs.writeFile(path.join(WEB, 'google-merchant-feed.xml'),
+    '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0"><channel>' +
+    `<title>Adzo</title><link>${SITE}/</link><description>Sản phẩm Adzo</description>\n` + items.join('\n') + '\n</channel></rss>\n');
+  console.log('merchant feed', items.length, 'sản phẩm');
 }
 
 /* ---------- Trang tìm kiếm + chỉ mục sản phẩm cho tìm kiếm ---------- */
@@ -167,4 +235,9 @@ await fs.writeFile(path.join(DIST, 'sitemap.xml'),
 console.log('built', count, 'files');
 
 /* ---------- SEO: canonical, meta, JSON-LD, robots.txt, sitemap.xml ---------- */
-await (await import('./seo.mjs')).run();
+// lastmod của sitemap = ngày sửa thật trong data/ (sản phẩm, bài viết; danh mục = sản phẩm mới sửa nhất) - SEO 12/2026.
+const LASTMOD = new Map();
+for (const [u, d] of Object.entries(site.pages)) if (d && d.lastmod) LASTMOD.set(u, d.lastmod);
+const newest = [...LASTMOD.values()].sort().pop();
+if (newest) LASTMOD.set('/', newest);
+await (await import('./seo.mjs')).run(LASTMOD);

@@ -1,2 +1,28 @@
 # Chuyển hướng 301 cho URL cũ (Cloudflare). 2026-11-05: đã xoá hết luật cũ vì site mới (URL cũ chưa có giá trị SEO).
 # Giới hạn Cloudflare: tối đa 100 luật "động" (có * / :splat) - vượt là Cloudflare từ chối deploy cả site.
+
+# 2026-12-07 (SEO): gộp sản phẩm trùng - Google đã chọn trang còn lại làm bản chính (GSC "Duplicate, Google chose different canonical").
+/may-bom-lepono-2hp-hong-90-acm150b3/ /may-bom-lepono-2hp-hong-90/ 301
+/may-bom-tan-hoan-cau-1hp-42-34/ /may-bom-tan-hoan-cau-1hp-hong-42-34/ 301
+/may-bom-rheken-jlm60-200-200w/ /may-bom-rheken-rjm60-200/ 301
+/bon-nhua-dai-phu-2000l-dung/ /bon-nhua-dai-phu-2000-lit-dung/ 301
+/may-bom-app-sv-1500-1500t/ /may-bom-app-sv-1500t/ 301
+/may-bom-lepono-2hp-hong-60-acm150b2/ /may-bom-lepono-2hp-hong-60/ 301
+/may-bom-tan-hoan-cau-2hp-60-49/ /may-bom-tan-hoan-cau-2hp-hong-60-49/ 301
+/may-bom-wilo-ph-2200q/ /may-bom-wilo-ph-2200q-3hp/ 301
+/may-nang-luong-mat-troi-dai-thanh-130-lit/ /may-nuoc-nong-dai-thanh-130l/ 301
+/may-bom-lepono-3hp-hong-114-acm220b4/ /may-bom-lepono-3hp-hong-114/ 301
+/may-bom-lepono-3hp-hong-90-ac220b3/ /may-bom-lepono-3hp-hong-90/ 301
+/may-bom-rheken-jlm90-1100a-1100w/ /may-bom-rheken-rjm90-1100a/ 301
+/may-bom-wilo-pd-300ea/ /may-bom-wilo-pd-300ea-300w/ 301
+/may-bom-app-mts-86t-5hp-380v/ /may-bom-app-mts-86t/ 301
+/may-bom-lepono-2hp-hong-114-acm150b4/ /may-bom-lepono-2hp-hong-114/ 301
+/may-thoi-hong-helong-gb-750-750w/ /may-thoi-khi-hong-helong-hb-750/ 301
+/may-bom-techrumi-ss120-2/ /may-bom-techrumi-ss120-2-0/ 301
+/may-bom-wilo-ph-400e/ /may-bom-wilo-ph-400e-800w/ 301
+/may-nang-luong-mat-troi-thai-duong-nang-180l-gold-nano/ /may-nuoc-nong-180l-thai-duong-nang-gold-nano/ 301
+/may-bom-lepono-ac400bf4/ /may-bom-lepono-5hp-hong-114-ac400b4/ 301
+/may-bom-wilo-ph-101e/ /may-bom-wilo-ph-101e-200w/ 301
+/may-nuoc-nong-mat-troi-thai-duong-nang-160l-gold-nano/ /may-nuoc-nong-160l-thai-duong-nang-gold-nano/ 301
+/may-nuoc-nong-mat-troi-thai-duong-nang-200l-gold-nano-2/ /may-nuoc-nong-200l-thai-duong-nang-gold-nano/ 301
+/may-nuoc-nong-mat-troi-thai-duong-nang-240l-gold-nano/ /may-nuoc-nong-240l-thai-duong-nang-gold-nano/ 301

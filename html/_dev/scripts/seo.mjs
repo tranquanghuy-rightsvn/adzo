@@ -208,7 +208,11 @@ function processPage(html, urlPath) {
     const body = text(pick(html, /<div class="(?:category-description|detail-descript|decription|page-detail-content)[^"]*">([\s\S]*?)<\/div>/));
     if (body.length > 60) description = body.slice(0, 157).replace(/\s+\S*$/, '') + '...';
     else if (noindex) description = title;
-    else if (bodyClass.includes('category_product')) description = `${title.replace(/\s*-\s*Adzo$/, '')} chính hãng, giá tốt tại Adzo. Giao hàng tận nơi, hotline ${S.hotline}.`;
+    else if (bodyClass.includes('category_product')) {
+      const pg = title.match(/\s*-\s*Trang (\d+)$/);
+      const name = title.replace(/\s*-\s*Trang \d+$/, '').replace(/\s*-\s*Adzo$/, '').replace(/:.*$/, '');
+      description = `${name} chính hãng, giá tốt tại Adzo${pg ? ' (trang ' + pg[1] + ')' : ''}. Giao hàng tận nơi, hotline ${S.hotline}.`;
+    }
     else if (urlPath !== '/') description = `${title.replace(/\s*-\s*Adzo$/, '')} - Adzo.vn: ${ORG.slogan}. Hotline ${S.hotline}.`;
   }
   const descTag = `<meta name="description" content="${esc(description)}">`;
@@ -255,7 +259,7 @@ function processPage(html, urlPath) {
   return { html, noindex };
 }
 
-export async function run() {
+export async function run(lastmod = new Map()) {
   const files = await walk(WEB);
   const indexable = [];
   let changed = 0;
@@ -271,7 +275,7 @@ export async function run() {
   indexable.sort((a, b) => (a === '/' ? -1 : b === '/' ? 1 : a.localeCompare(b)));
   await fs.writeFile(path.join(WEB, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    indexable.map((u) => `  <url><loc>${esc(abs(u))}</loc></url>`).join('\n') + '\n</urlset>\n');
+    indexable.map((u) => `  <url><loc>${esc(abs(u))}</loc>${lastmod.get(u) ? `<lastmod>${lastmod.get(u)}</lastmod>` : ''}</url>`).join('\n') + '\n</urlset>\n');
 
   await fs.writeFile(path.join(WEB, 'robots.txt'),
     `User-agent: *\nAllow: /\nDisallow: /_dev/\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);

@@ -770,3 +770,6 @@ strong, b { font-weight: 700; }
   .footer-main { padding: 40px 0 28px; }
   .footer-bottom__row { justify-content: center; text-align: center; }
 }
+
+/* H1 trang chủ: cho Google + trình đọc màn hình, không đổi giao diện (SEO 12/2026) */
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

@@ -1578,21 +1578,6 @@
   "smart": true
  },
  {
-  "id": "7525",
-  "slug": "may-bom-techrumi-ss120-2",
-  "name": "Máy bơm TECHRUMI SS120-2.0 (2Hp)",
-  "price": 3030000,
-  "old_price": null,
-  "img": "/assets/img/images/7525.jpg",
-  "categories": [
-   "may-bom-nuoc",
-   "san-pham-cong-nghiep"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-11-16T17:08:35Z",
-  "smart": true
- },
- {
   "id": "7527",
   "slug": "may-bom-techrumi-ss120-1-0",
   "name": "Máy bơm TECHRUMI SS120/1.0 (1HP)",
@@ -3370,10 +3355,11 @@
   "img": "/assets/img/images/1966.jpg",
   "categories": [
    "san-pham-cong-nghiep",
-   "may-nuoc-nong-truc-tiep-gian-tiep"
+   "may-nuoc-nong-truc-tiep-gian-tiep",
+   "may-nuoc-nong-mat-troi/son-ha"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "1135",
@@ -5455,7 +5441,7 @@
    "bon-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "2425",
@@ -6322,7 +6308,7 @@
    "may-bom-nuoc/may-bom-app"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "1696",
@@ -6772,7 +6758,7 @@
    "may-bom-nuoc/may-bom-app"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "23",
@@ -9287,7 +9273,7 @@
    "may-bom-nuoc/may-bom-lepono"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "180",
@@ -9317,7 +9303,7 @@
    "may-bom-nuoc/may-bom-lepono"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "169",
@@ -9347,7 +9333,7 @@
    "may-bom-nuoc/may-bom-lepono"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "943",
@@ -9377,7 +9363,7 @@
    "may-bom-nuoc/may-bom-lepono"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "177",
@@ -9407,7 +9393,7 @@
    "may-bom-nuoc/may-bom-lepono"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "215",
@@ -9491,21 +9477,6 @@
   "price": 4935000,
   "old_price": null,
   "img": "/assets/img/images/7823.jpg",
-  "categories": [
-   "may-bom-nuoc",
-   "san-pham-cong-nghiep",
-   "may-bom-nuoc/may-bom-lepono"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
- },
- {
-  "id": "2886",
-  "slug": "may-bom-lepono-ac400bf4",
-  "name": "Máy bơm Lepono AC400BF4 (5.5HP họng 114)",
-  "price": 8380000,
-  "old_price": null,
-  "img": "/assets/img/images/2886.jpg",
   "categories": [
    "may-bom-nuoc",
    "san-pham-cong-nghiep",
@@ -9931,7 +9902,7 @@
    "bon-nuoc/dai-phu"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "637",
@@ -13779,7 +13750,7 @@
    "san-pham-cong-nghiep"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "2161",
@@ -13821,7 +13792,7 @@
    "san-pham-cong-nghiep"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "2874",
@@ -14492,7 +14463,7 @@
    "may-bom-nuoc/may-bom-wilo"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "2393",
@@ -14795,7 +14766,7 @@
    "may-bom-nuoc/may-bom-wilo"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "6764",
@@ -14840,7 +14811,7 @@
    "may-bom-nuoc/may-bom-wilo"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "2411",
@@ -14870,7 +14841,7 @@
    "may-bom-nuoc/may-bom-wilo"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "6736",
@@ -15419,10 +15390,11 @@
   "img": "/assets/img/images/29.jpg",
   "categories": [
    "san-pham-cong-nghiep",
-   "may-nuoc-nong-truc-tiep-gian-tiep"
+   "may-nuoc-nong-truc-tiep-gian-tiep",
+   "may-nuoc-nong-mat-troi/dai-thanh"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "35",
@@ -16002,10 +15974,11 @@
   "img": "/assets/img/images/1965.jpg",
   "categories": [
    "san-pham-cong-nghiep",
-   "may-nuoc-nong-truc-tiep-gian-tiep"
+   "may-nuoc-nong-truc-tiep-gian-tiep",
+   "may-nuoc-nong-mat-troi/son-ha"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "1918",
@@ -17119,7 +17092,7 @@
    "may-nuoc-nong-mat-troi/megasun"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "1521",
@@ -17248,10 +17221,11 @@
   "img": "/assets/img/images/1967.jpg",
   "categories": [
    "san-pham-cong-nghiep",
-   "may-nuoc-nong-truc-tiep-gian-tiep"
+   "may-nuoc-nong-truc-tiep-gian-tiep",
+   "may-nuoc-nong-mat-troi/son-ha"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "1033",
@@ -17291,10 +17265,11 @@
   "img": "/assets/img/images/1963.jpg",
   "categories": [
    "san-pham-cong-nghiep",
-   "may-nuoc-nong-truc-tiep-gian-tiep"
+   "may-nuoc-nong-truc-tiep-gian-tiep",
+   "may-nuoc-nong-mat-troi/son-ha"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "1032",
@@ -17592,7 +17567,7 @@
    "may-thoi-khi/hong-helong"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "1089",
@@ -18836,7 +18811,7 @@
    "bon-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "2673",
@@ -18865,7 +18840,7 @@
    "bon-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "2671",
@@ -18910,7 +18885,7 @@
    "may-bom-nuoc/may-bom-rheken"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "2529",
@@ -19180,7 +19155,7 @@
    "may-bom-nuoc/may-bom-rheken"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-18T06:05:40Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "2515",
@@ -19566,7 +19541,7 @@
    "bon-nuoc/dai-thanh"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8390",
@@ -19579,7 +19554,7 @@
    "bon-nuoc/dai-thanh"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8391",
@@ -19605,7 +19580,7 @@
    "bon-nuoc/dai-thanh"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8393",
@@ -19640,19 +19615,6 @@
   "price": 16000000,
   "old_price": null,
   "img": "/assets/img/images/8395.jpg",
-  "categories": [
-   "bon-nuoc/dai-phu"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8396",
-  "slug": "bon-nhua-dai-phu-2000l-dung",
-  "name": "Bồn Nhựa Đại Phú 2000 lít đứng",
-  "price": 3300000,
-  "old_price": null,
-  "img": "/assets/img/images/8396.jpg",
   "categories": [
    "bon-nuoc/dai-phu"
   ],
@@ -19696,7 +19658,7 @@
    "bon-nuoc/dai-thanh"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8400",
@@ -19709,7 +19671,7 @@
    "bon-nuoc/dai-phu"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8401",
@@ -19722,7 +19684,7 @@
    "bon-nuoc/dai-phu"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8402",
@@ -19735,7 +19697,7 @@
    "bon-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8403",
@@ -19865,7 +19827,7 @@
    "bon-nuoc/dai-phu"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8413",
@@ -19878,33 +19840,7 @@
    "may-bom-nuoc/may-bom-app"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8414",
-  "slug": "may-bom-app-mts-86t-5hp-380v",
-  "name": "Máy bơm APP MTS-86T (5HP 380v)",
-  "price": 13938000,
-  "old_price": null,
-  "img": "/assets/img/images/8414.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-app"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8415",
-  "slug": "may-bom-app-sv-1500-1500t",
-  "name": "Máy bơm APP SV-1500",
-  "price": 7660000,
-  "old_price": null,
-  "img": "/assets/img/images/8415.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-app"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8416",
@@ -19917,7 +19853,7 @@
    "may-bom-nuoc/may-bom-bentas"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8417",
@@ -19930,7 +19866,7 @@
    "may-bom-nuoc/may-bom-dragonsea"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8418",
@@ -19943,7 +19879,7 @@
    "may-bom-nuoc/may-bom-dragonsea"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8419",
@@ -19956,72 +19892,7 @@
    "may-bom-nuoc/may-bom-dragonsea"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8420",
-  "slug": "may-bom-lepono-2hp-hong-114-acm150b4",
-  "name": "Máy bơm Lepono 2HP họng 114 (ACm150B4)",
-  "price": 4230000,
-  "old_price": null,
-  "img": "/assets/img/images/8420.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-lepono"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8421",
-  "slug": "may-bom-lepono-2hp-hong-60-acm150b2",
-  "name": "Máy bơm Lepono 2HP họng 60 (ACm150B2)",
-  "price": 3050000,
-  "old_price": null,
-  "img": "/assets/img/images/8421.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-lepono"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8422",
-  "slug": "may-bom-lepono-2hp-hong-90-acm150b3",
-  "name": "Máy bơm Lepono 2HP họng 90 (ACm150B3)",
-  "price": 3250000,
-  "old_price": null,
-  "img": "/assets/img/images/8422.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-lepono"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8423",
-  "slug": "may-bom-lepono-3hp-hong-114-acm220b4",
-  "name": "Máy bơm Lepono 3HP họng 114 (ACm220B4)",
-  "price": 5310000,
-  "old_price": null,
-  "img": "/assets/img/images/8423.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-lepono"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8424",
-  "slug": "may-bom-lepono-3hp-hong-90-ac220b3",
-  "name": "Máy bơm Lepono 3HP họng 90 (ACm220B3)",
-  "price": 4450000,
-  "old_price": null,
-  "img": "/assets/img/images/8424.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-lepono"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8425",
@@ -20044,10 +19915,12 @@
   "old_price": null,
   "img": "/assets/img/images/8426.jpg",
   "categories": [
-   "may-bom-nuoc/may-bom-lepono"
+   "may-bom-nuoc/may-bom-lepono",
+   "may-bom-nuoc",
+   "san-pham-cong-nghiep"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8427",
@@ -20073,7 +19946,7 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8429",
@@ -20099,7 +19972,7 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8431",
@@ -20112,7 +19985,7 @@
    "may-bom-nuoc/may-bom-maro"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8432",
@@ -20138,7 +20011,7 @@
    "may-thoi-khi/hailea"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8434",
@@ -20151,7 +20024,7 @@
    "may-thoi-khi/hailea"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8435",
@@ -20164,33 +20037,7 @@
    "may-thoi-khi/hailea"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8436",
-  "slug": "may-bom-rheken-jlm60-200-200w",
-  "name": "Máy bơm RHEKEN RJm60-200 (200w)",
-  "price": 1050000,
-  "old_price": null,
-  "img": "/assets/img/images/8436.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-rheken"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8437",
-  "slug": "may-bom-rheken-jlm90-1100a-1100w",
-  "name": "Máy bơm RHEKEN RJm90-1100A (1.5Hp)",
-  "price": 3150000,
-  "old_price": null,
-  "img": "/assets/img/images/8437.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-rheken"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8438",
@@ -20203,7 +20050,7 @@
    "may-bom-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8439",
@@ -20216,33 +20063,7 @@
    "may-bom-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8440",
-  "slug": "may-bom-tan-hoan-cau-1hp-42-34",
-  "name": "Máy bơm Tân Hoàn Cầu 1Hp họng 42-34 (SP-750)",
-  "price": 2020000,
-  "old_price": null,
-  "img": "/assets/img/images/8440.jpg",
-  "categories": [
-   "may-bom-nuoc"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8441",
-  "slug": "may-bom-tan-hoan-cau-2hp-60-49",
-  "name": "Máy bơm Tân Hoàn Cầu 2Hp họng 60-49 (SP-1500)",
-  "price": 3220000,
-  "old_price": null,
-  "img": "/assets/img/images/8441.jpg",
-  "categories": [
-   "may-bom-nuoc"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8442",
@@ -20255,7 +20076,7 @@
    "may-bom-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8443",
@@ -20268,7 +20089,7 @@
    "may-bom-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8444",
@@ -20278,10 +20099,12 @@
   "old_price": null,
   "img": "/assets/img/images/8444.jpg",
   "categories": [
-   "may-bom-nuoc"
+   "may-bom-nuoc",
+   "san-pham-cong-nghiep"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z",
+  "smart": true
  },
  {
   "id": "8445",
@@ -20294,7 +20117,7 @@
    "may-bom-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8446",
@@ -20307,20 +20130,7 @@
    "may-bom-nuoc"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8447",
-  "slug": "may-bom-wilo-pd-300ea",
-  "name": "Máy bơm Wilo PD-300EA 300w",
-  "price": 4055000,
-  "old_price": null,
-  "img": "/assets/img/images/8447.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-wilo"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8448",
@@ -20333,33 +20143,7 @@
    "may-bom-nuoc/may-bom-wilo"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8449",
-  "slug": "may-bom-wilo-ph-101e",
-  "name": "Máy bơm WiLo PH-101E 200w",
-  "price": 2975000,
-  "old_price": null,
-  "img": "/assets/img/images/8449.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-wilo"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8450",
-  "slug": "may-bom-wilo-ph-2200q",
-  "name": "Máy bơm WiLo PH-2200Q 3Hp 380v",
-  "price": 13363000,
-  "old_price": null,
-  "img": "/assets/img/images/8450.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-wilo"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8451",
@@ -20372,7 +20156,7 @@
    "may-bom-nuoc/may-bom-wilo"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8452",
@@ -20385,20 +20169,7 @@
    "may-bom-nuoc/may-bom-wilo"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8453",
-  "slug": "may-bom-wilo-ph-400e",
-  "name": "Máy bơm WiLo PH-400E 800w",
-  "price": 7245000,
-  "old_price": null,
-  "img": "/assets/img/images/8453.jpg",
-  "categories": [
-   "may-bom-nuoc/may-bom-wilo"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8454",
@@ -20427,45 +20198,6 @@
   "updated_at": "2026-10-21T16:17:13Z"
  },
  {
-  "id": "8456",
-  "slug": "may-nang-luong-mat-troi-dai-thanh-130-lit",
-  "name": "Máy Nước Nóng Đại Thành 130L",
-  "price": 5990000,
-  "old_price": null,
-  "img": "/assets/img/images/8456.jpg",
-  "categories": [
-   "may-nuoc-nong-mat-troi/dai-thanh"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8457",
-  "slug": "may-nang-luong-mat-troi-thai-duong-nang-180l-gold-nano",
-  "name": "Máy Nước Nóng 180L Thái Dương Năng Gold Nano",
-  "price": 7600000,
-  "old_price": null,
-  "img": "/assets/img/images/8457.jpg",
-  "categories": [
-   "may-nuoc-nong-mat-troi/son-ha"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8458",
-  "slug": "may-nuoc-nong-mat-troi-thai-duong-nang-160l-gold-nano",
-  "name": "Máy Nước Nóng 160L Thái Dương Năng Gold Nano",
-  "price": 6100000,
-  "old_price": null,
-  "img": "/assets/img/images/8458.jpg",
-  "categories": [
-   "may-nuoc-nong-mat-troi/son-ha"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
   "id": "8459",
   "slug": "may-nuoc-nong-mat-troi-thai-duong-nang-200l-gold-nano",
   "name": "Máy Nước Nóng 220L Thái Dương Năng Gold Nano",
@@ -20476,33 +20208,7 @@
    "may-nuoc-nong-mat-troi/son-ha"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8460",
-  "slug": "may-nuoc-nong-mat-troi-thai-duong-nang-200l-gold-nano-2",
-  "name": "Máy Nước Nóng 200L Thái Dương Năng Gold Nano",
-  "price": 9300000,
-  "old_price": null,
-  "img": "/assets/img/images/8460.jpg",
-  "categories": [
-   "may-nuoc-nong-mat-troi/son-ha"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
-  "id": "8461",
-  "slug": "may-nuoc-nong-mat-troi-thai-duong-nang-240l-gold-nano",
-  "name": "Máy Nước Nóng 240L Thái Dương Năng Gold Nano",
-  "price": 10500000,
-  "old_price": null,
-  "img": "/assets/img/images/8461.jpg",
-  "categories": [
-   "may-nuoc-nong-mat-troi/son-ha"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  },
  {
   "id": "8462",
@@ -20544,19 +20250,6 @@
   "updated_at": "2026-10-21T16:17:13Z"
  },
  {
-  "id": "8465",
-  "slug": "may-thoi-hong-helong-gb-750-750w",
-  "name": "Máy thổi Khí Hong Helong HB-750",
-  "price": 5995000,
-  "old_price": null,
-  "img": "/assets/img/images/8465.jpg",
-  "categories": [
-   "may-thoi-khi/hong-helong"
-  ],
-  "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
- },
- {
   "id": "8466",
   "slug": "motor-bao-long-5hp-tua-1400",
   "name": "Motor Bảo Long 5Hp tua chậm",
@@ -20567,6 +20260,6 @@
    "dong-co-motor-dien/bao-long"
   ],
   "status": "Còn hàng",
-  "updated_at": "2026-10-21T16:17:13Z"
+  "updated_at": "2026-12-07T09:00:00Z"
  }
 ]

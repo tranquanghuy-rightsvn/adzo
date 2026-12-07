@@ -191,9 +191,14 @@ số, thẻ, quy trình, slider ảnh, tab, hỏi đáp xổ xuống...). Có �
 
 7. **Smart content tự động ban đêm** (thêm 04/11/2026, hàm `autoSmart*` trong `gas/Code.js`):
    - Mỗi đêm ~0h giờ VN (trigger Apps Script hằng ngày `autoSmartNightly`, giờ thật lệch ±15 phút) chuyển
-     **1 bài viết + 9 sản phẩm CHƯA dùng Smart content** (tỉ lệ 1:9, chốt 04/11/2026; hằng `AUTO_SMART_PER_DAY`) (không có cờ `smart` trong `posts.json` /
+     **1 bài viết CHƯA dùng Smart content** (04/11/2026 chốt 1 bài + 9 sản phẩm; **07/12/2026 dừng phần sản phẩm** theo kết quả khám SEO, hằng `AUTO_SMART_PER_DAY = { post: 1, product: 0 }`) (không có cờ `smart` trong `posts.json` /
      `products.json`), theo thứ tự trong danh sách (mới nhất trước). Bài đã có `smart.html` nhưng thiếu cờ:
      chỉ bổ sung cờ, không tính vào số lượng. Bài không có nội dung: bỏ qua.
+   - **Luật link nội bộ (thêm 11/11/2026): bài viết LẪN sản phẩm chuyển tự động đều BẮT BUỘC có ≥ 2 link
+     nội bộ** (prompt sản phẩm bật `require_links`: ưu tiên danh mục + sản phẩm cùng loại). AI chèn thiếu →
+     server tự thêm dòng `<p class="smc-more">Xem thêm: …</p>` cuối bài từ danh sách trang liên quan
+     (`ensureInternalLinks_`, không gọi AI lại). Không có trang liên quan nào và nội dung gốc cũng chưa có link
+     → bỏ qua bài đó (ghi vào `errors` của `AUTO_SMART_LAST`), lấy bài kế tiếp cho đủ số lượng.
    - Sản phẩm: như nút "Chuyển sang Smart content" với chữ "Giữ nguyên, chỉ dàn trang". **Bài viết: chế độ
      `expand`** (chỉ việc tự động dùng) - giữ hết chữ/ảnh/link gốc và viết DÀY hơn ~1,6-2 lần: cách hoạt động,
      cách chọn, bảng so sánh, mẹo lắp đặt/sử dụng, lỗi hay gặp, bảo trì, hỏi đáp 4-6 câu; chỉ kiến thức chung
@@ -214,8 +219,9 @@ số, thẻ, quy trình, slider ảnh, tab, hỏi đáp xổ xuống...). Có �
      tiêu đề; giữ link sẵn có; thêm từ danh sách tối đa 15 trang gần chủ đề do server chọn
      (`smartLinkCandidates_`: danh mục sản phẩm, ≤ 8 sản phẩm, bài viết khác — so từ của tiêu đề + từ khoá,
      bỏ từ chung `LINK_STOPWORDS_`). Bọc cụm từ có sẵn, không có thì thêm 1 dòng "Xem thêm: …" cuối mục
-     (cho phép cả khi "Giữ nguyên chữ"). Viết bằng AI (mục 6): mỗi mục thân bài / kết bài của bài viết có
-     đúng 1 link. Sản phẩm: không bắt buộc.
+     (cho phép cả khi "Giữ nguyên chữ"); AI chèn thiếu thì server tự thêm dòng "Xem thêm" cho đủ 2. Viết bằng
+     AI (mục 6): mỗi mục thân bài / kết bài của bài viết có đúng 1 link. Sản phẩm: bấm tay không bắt buộc;
+     tự động ban đêm bắt buộc (mục 7).
    - **AI sửa cả Mô tả ngắn** (field `short_desc` trong kết quả): bài viết = `description` (thẻ bài + meta
      description), 120-160 ký tự, có từ khoá chính; sản phẩm = `short_desc` (cạnh giá), 2-5 dòng, không bịa
      thông số/giá/khuyến mãi/bảo hành. Bấm tay: điền vào ô Mô tả ngắn của form, chỉ lên web khi Lưu. Tự
@@ -316,6 +322,14 @@ số, thẻ, quy trình, slider ảnh, tab, hỏi đáp xổ xuống...). Có �
    - Nội dung = Mô tả chi tiết; ngưỡng độ dài 300-1.500 từ (bài viết 800-2.000). Có tiêu chí "Nội
      dung có ảnh minh hoạ" (ngoài ảnh sản phẩm); kiểm tra trùng tên với sản phẩm khác.
 
+8. **SEO do build tự sinh (07/12/2026, `html/_dev/scripts/lib/cms.mjs`):**
+   - Mô tả SEO sản phẩm: build BỎ mô tả nhập từ site cũ nếu nó trùng với sản phẩm khác, dài > 165 ký tự, kết thúc
+     "..." (trích cắt giữa câu), lặp tên sản phẩm hoặc chứa số điện thoại không phải hotline → thay bằng
+     "<Tên> giá <giá>: hàng chính hãng tại Adzo, <tình trạng>, giao hàng tận nơi. Gọi <hotline> để được tư vấn và báo giá."
+     Muốn mô tả riêng: nhập Mô tả SEO gọn, ≤ 160 ký tự, không "..." ở cuối.
+   - Feed Google Merchant Center `https://www.adzo.vn/google-merchant-feed.xml` (sản phẩm có giá + ảnh; hãng = tên danh mục con).
+   - Gộp sản phẩm trùng: xoá bản trùng + dòng 301 trong `html/_redirects` (24 dòng ngày 07/12/2026, luật tĩnh).
+
 ## III-B. Danh mục sản phẩm
 
 - Field có ô nhập: giống danh mục bài viết (Tên, H1, URL, Danh mục cha, SEO×3).
@@ -326,6 +340,10 @@ số, thẻ, quy trình, slider ảnh, tab, hỏi đáp xổ xuống...). Có �
 - Xoá: CHẶN nếu còn danh mục con. Sản phẩm đang thuộc danh mục bị xoá được tự gỡ danh mục đó
   (sản phẩm không bị xoá; sản phẩm không còn danh mục nào vẫn có trang riêng).
 - Menu danh mục ở header KHÔNG tự đổi theo (sửa tay `html/js/menu-data.js`).
+- **SEO do build tự sinh (07/12/2026):** `<title>` = Tiêu đề SEO (hoặc Tên) đã bỏ chữ HOA ("BỒN NƯỚC Hwata" → "Bồn nước Hwata")
+  + ": N mẫu, giá từ X" (số liệu thật, tự cập nhật); trang 2 trở đi thêm " - Trang N". Danh mục chưa có `description`
+  → build sinh đoạn giới thiệu (số sản phẩm, khoảng giá, link hãng con / danh mục cha). `sitemap.xml` có `lastmod`
+  = `updated_at` của sản phẩm/bài (danh mục = sản phẩm mới sửa nhất).
 
 ## IV. Sửa / Xoá (mọi loại nội dung)
 
