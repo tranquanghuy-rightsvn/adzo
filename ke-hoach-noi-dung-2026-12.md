@@ -3,7 +3,7 @@
 Lập 07/12/2026 theo kết quả khám SEO (báo cáo `smart_report/bao-cao-seo-adzo-2026-12`).
 Nguyên tắc: mỗi bài có lý do từ số liệu Search Console, không trùng trang đã có (`topic_check.py`), dẫn về danh mục/sản phẩm.
 Nhịp: 2 lượt/tuần, Thứ 3 và Thứ 6 (1 bài mới + 1 cập nhật). Cùng cụm chủ đề cách nhau ≥ 2 tuần.
-Smart content tự động ban đêm: đã dừng phần sản phẩm (07/12/2026), vẫn chạy 1 bài viết/đêm (chế độ viết dày thêm).
+Smart content tự động ban đêm: đã dừng phần sản phẩm (07/12/2026). Phần bài viết để 1 bài/đêm nhưng cả 15 bài đã có Smart content, nên hiện không chạy gì; chỉ chạy lại khi có bài mới chưa làm.
 
 | Ngày | Loại | Chủ đề / trang | Bằng chứng (GSC 3 tháng) | topic_check | Trạng thái |
 |---|---|---|---|---|---|

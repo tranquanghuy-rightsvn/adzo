@@ -20,7 +20,7 @@ Search Console: tài khoản web100.vn, thuộc tính `https://www.adzo.vn/` (kh
 
 | Ngày | Commit | Việc đã làm |
 |---|---|---|
-| 07/12/2026 | f8e2b64db | Gộp 24 sản phẩm trùng (301). Mô tả sản phẩm tự sinh khi mô tả cũ lỗi. Title danh mục "Tên: N mẫu, giá từ X", phân trang "- Trang N", đoạn giới thiệu danh mục tự sinh. Sitemap có lastmod. Trang chủ có H1 + nội dung dựng sẵn. Feed Google Merchant `/google-merchant-feed.xml`. Thay số 0933110083 + "Alolaco.com" ở 35 sản phẩm. Dừng Smart content tự động cho sản phẩm (giữ 1 bài viết/đêm). Gửi lại sitemap + yêu cầu lập chỉ mục trang chủ. |
+| 07/12/2026 | f8e2b64db | Gộp 24 sản phẩm trùng (301). Mô tả sản phẩm tự sinh khi mô tả cũ lỗi. Title danh mục "Tên: N mẫu, giá từ X", phân trang "- Trang N", đoạn giới thiệu danh mục tự sinh. Sitemap có lastmod. Trang chủ có H1 + nội dung dựng sẵn. Feed Google Merchant `/google-merchant-feed.xml`. Thay số 0933110083 + "Alolaco.com" ở 35 sản phẩm. Dừng Smart content tự động cho sản phẩm (để 1 bài viết/đêm, nhưng 15/15 bài đã có nên thực tế không chạy). Gửi lại sitemap + yêu cầu lập chỉ mục trang chủ. |
 | 07/12/2026 | 02f624629 | Kế hoạch nội dung 12/2026 – 01/2027. |
 | 07/12/2026 | f0a7c2653 | Gộp thêm 21 bản ghi sai slug / trùng nội dung vào sản phẩm đúng (301). Tổng 46 luật trong `_redirects` (giới hạn 100). |
 | 07/12/2026 | e8ca74eca | Thay số 0986 838 090 bằng hotline 0903 88 91 02 ở 2 trang điện mặt trời Megasun. |
